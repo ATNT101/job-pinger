@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-11-29 18:33 | 2027 | Keppel (Fund Management & Investment) | [[Keppel Internship Programme 2027] Intern, OneInfra Investment (May - Aug/Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-oneinfra-investment-may-aug-dec-2027-at-keppel-fund-management-investment-4494290453) | Singapore, Singapore |
+| 2026-11-29 18:33 | 2027 | Keppel (Fund Management & Investment) | [[Keppel Internship Programme 2027] Intern, Keppel Credit (May - Aug 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-keppel-credit-may-aug-2027-at-keppel-fund-management-investment-4494290465) | Singapore, Singapore |
 | 2026-11-27 16:01 | 2027 | Rothschild & Co | [leveraged finance 2027 summer analyst programme london](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/leveraged-finance-2027-summer-analyst-programme---london/) |  |
 | 2026-11-27 10:20 | 2027 | Citi | [Banking - Commercial Banking, Summer Analyst, Taiwan – APAC, 2027](https://jobs.citi.com/job/taipei/banking-commercial-banking-summer-analyst-taiwan-apac-2027/287/102161045632) |  |
 | 2026-11-27 10:20 | 2027 | Citi | [Banking - Investment Banking, Summer Analyst, Taiwan – APAC, 2027](https://jobs.citi.com/job/taipei/banking-investment-banking-summer-analyst-taiwan-apac-2027/287/102161045616) |  |
