@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-11-30 18:41 | 2027 | MNP | [Analyste, Gestion du risque d'entreprise - Infrastructure et projets en capitaux (Stages Hiver, Été & Automne 2027)](https://ca.linkedin.com/jobs/view/analyste-gestion-du-risque-d-entreprise-infrastructure-et-projets-en-capitaux-stages-hiver-%C3%A9t%C3%A9-automne-2027-at-mnp-4487147416) | Montreal, Quebec, Canada |
 | 2026-11-30 16:36 | 2027 | Deutsche Bank | [Deutsche Bank Apprenticeship Programme - Investment Banking & Capital Markets - London - 2027](https://uk.linkedin.com/jobs/view/deutsche-bank-apprenticeship-programme-investment-banking-capital-markets-london-2027-at-deutsche-bank-4494546528) | London, England, United Kingdom |
 | 2026-11-30 13:15 | 2027 | Bank of America | [Global Capital Markets, Debt Capital Markets, 2027 Apprentice within the Global Corporate & Investment Banking Division – London](https://uk.linkedin.com/jobs/view/global-capital-markets-debt-capital-markets-2027-apprentice-within-the-global-corporate-investment-banking-division-%E2%80%93-london-at-bank-of-america-4495968554) | London, England, United Kingdom |
 | 2026-11-29 20:21 | 2027 | Keppel (Fund Management & Investment) | [[Keppel Internship Programme 2027] Intern, DC Investment (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-dc-investment-june-dec-2027-at-keppel-fund-management-investment-4494284745) | Singapore, Singapore |
