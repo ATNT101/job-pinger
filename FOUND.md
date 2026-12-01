@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 00:16 | 2027 | Bluevale Capital Group | [Intern, Investments (Summer 2027)](https://ca.linkedin.com/jobs/view/intern-investments-summer-2027-at-bluevale-capital-group-4495976770) | Toronto, Ontario, Canada |
 | 2026-11-30 21:57 | IB-2028 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst - Project Advisory & Finance (4 Months)](https://ca.linkedin.com/jobs/view/2028-capital-markets-global-investment-banking-summer-analyst-project-advisory-finance-4-months-at-rbc-4496528242) | Calgary, Alberta, Canada |
 | 2026-11-30 21:57 | IB-2028 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)](https://ca.linkedin.com/jobs/view/2028-capital-markets-global-investment-banking-summer-analyst-4-months-at-rbc-4496512761) | Calgary, Alberta, Canada |
 | 2026-11-30 21:41 | 2027 | Scotiabank 2027 | [Accounting Officer, Trade Corrections - Term Position Until Oct. 2027](https://jobs.scotiabank.com/job/Toronto-Accounting-Officer%2C-Trade-Corrections-Term-Position-Until-Oct_-2027-ON-M5J2M4/608535417/) |  |
