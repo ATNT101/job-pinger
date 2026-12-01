@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 08:46 | IB-2028 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers (California)](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) | 2 Locations |
 | 2026-12-01 07:54 | IB-2028 | RBC (early talent) | [2028 Capital Markets, Global Investment Banking Summer Analyst - Project Advisory & Finance (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/CALGARY-Alberta-Canada/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst---Project-Advisory---Finance---4-Months-_R-0000193879) | CALGARY, Alberta, Canada |
 | 2026-12-01 07:54 | IB-2028 | RBC (early talent) | [2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/CALGARY-Alberta-Canada/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst--4-Months-_R-0000193878) | CALGARY, Alberta, Canada |
 | 2026-12-01 07:13 | 2027 | AIA | [2027 Financial Planning Student Internship / 金融管理培训生(IANG/Bilingual Chinese)](https://hk.linkedin.com/jobs/view/2027-financial-planning-student-internship-%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E5%9F%B9%E8%AE%AD%E7%94%9F-iang-bilingual-chinese-at-aia-4496265416) | Hong Kong SAR |
