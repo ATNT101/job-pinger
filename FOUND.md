@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 18:14 | 2027 | OMERS | [Intern, Infrastructure Investments Summer 2027](https://uk.linkedin.com/jobs/view/intern-infrastructure-investments-summer-2027-at-omers-4494890308) | London, England, United Kingdom |
 | 2026-12-01 17:53 | 2027 | targetjobs UK | [2027 - Risk - Industrial Placement](https://uk.linkedin.com/jobs/view/2027-risk-industrial-placement-at-targetjobs-uk-4496608914) | London Area, United Kingdom |
 | 2026-12-01 17:22 | IB-2028 | BMO | [BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary](https://ca.linkedin.com/jobs/view/bmo-capital-markets-summer-2028-investment-banking-analyst-intern-calgary-at-bmo-4496793064) | Calgary, Alberta, Canada |
 | 2026-12-01 17:17 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029), Portfolio Valuation and Fund Advisory Services - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Atlanta-GA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R3802) | 9 Locations |
