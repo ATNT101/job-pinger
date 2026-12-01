@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 20:54 | IB-2028 | Citi | [Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028](https://jobs.citi.com/job/toronto/banking-investment-banking-summer-analyst-toronto-can-2028/287/104049605568) |  |
 | 2026-12-01 18:14 | 2027 | OMERS | [Intern, Infrastructure Investments Summer 2027](https://uk.linkedin.com/jobs/view/intern-infrastructure-investments-summer-2027-at-omers-4494890308) | London, England, United Kingdom |
 | 2026-12-01 17:53 | 2027 | targetjobs UK | [2027 - Risk - Industrial Placement](https://uk.linkedin.com/jobs/view/2027-risk-industrial-placement-at-targetjobs-uk-4496608914) | London Area, United Kingdom |
 | 2026-12-01 17:22 | IB-2028 | BMO | [BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary](https://ca.linkedin.com/jobs/view/bmo-capital-markets-summer-2028-investment-banking-analyst-intern-calgary-at-bmo-4496793064) | Calgary, Alberta, Canada |
