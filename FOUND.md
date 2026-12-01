@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 05:10 | IB-2028 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) | 2 Locations |
+| 2026-12-01 05:10 | IB-2028 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers (Toronto)](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770) | Toronto, Canada |
 | 2026-12-01 05:05 | IB-2028 | Piper Sandler | [Campus Recruiting – 2028 Investment Banking Summer Analyst – Birmingham, MI](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780) | Birmingham, MI |
 | 2026-12-01 00:16 | 2027 | Bluevale Capital Group | [Intern, Investments (Summer 2027)](https://ca.linkedin.com/jobs/view/intern-investments-summer-2027-at-bluevale-capital-group-4495976770) | Toronto, Ontario, Canada |
 | 2026-11-30 21:57 | IB-2028 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst - Project Advisory & Finance (4 Months)](https://ca.linkedin.com/jobs/view/2028-capital-markets-global-investment-banking-summer-analyst-project-advisory-finance-4-months-at-rbc-4496528242) | Calgary, Alberta, Canada |
