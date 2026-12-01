@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 07:13 | 2027 | AIA | [2027 Financial Planning Student Internship / 金融管理培训生(IANG/Bilingual Chinese)](https://hk.linkedin.com/jobs/view/2027-financial-planning-student-internship-%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E5%9F%B9%E8%AE%AD%E7%94%9F-iang-bilingual-chinese-at-aia-4496265416) | Hong Kong SAR |
 | 2026-12-01 05:10 | IB-2028 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) | 2 Locations |
 | 2026-12-01 05:10 | IB-2028 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers (Toronto)](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770) | Toronto, Canada |
 | 2026-12-01 05:05 | IB-2028 | Piper Sandler | [Campus Recruiting – 2028 Investment Banking Summer Analyst – Birmingham, MI](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780) | Birmingham, MI |
