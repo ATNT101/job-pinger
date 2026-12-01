@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-01 17:22 | IB-2028 | BMO | [BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary](https://ca.linkedin.com/jobs/view/bmo-capital-markets-summer-2028-investment-banking-analyst-intern-calgary-at-bmo-4496793064) | Calgary, Alberta, Canada |
 | 2026-12-01 17:17 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029), Portfolio Valuation and Fund Advisory Services - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Atlanta-GA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R3802) | 9 Locations |
 | 2026-12-01 17:17 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029), Corporate Valuation Advisory Services - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029---Corporate-Valuation-Advisory-Services---Multiple-Locations_R3798) | 4 Locations |
 | 2026-12-01 17:17 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029) - Transaction Advisory Services – Financial and Accounting Due Diligence Reporting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Financial-and-Accounting-Due-Diligence-Reporting---Multiple-Locations_R3804) | 5 Locations |
