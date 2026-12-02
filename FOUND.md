@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-02 08:30 | 2027 | Jefferies | [2027 Equities Sales & Trading Summer Analyst – High Touch Trading – Hong Kong](https://hk.linkedin.com/jobs/view/2027-equities-sales-trading-summer-analyst-%E2%80%93-high-touch-trading-%E2%80%93-hong-kong-at-jefferies-4495169063) | Hong Kong, Hong Kong SAR |
 | 2026-12-02 05:04 | 2027 | Keppel Ltd. | [[Keppel Internship Programme 2027] Intern, Treasury (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-treasury-june-dec-2027-at-keppel-ltd-4494290463) | Singapore, Singapore |
 | 2026-12-02 01:12 | 2027 | EY | [Intern - Tax, Financial Services (Transfer Pricing) (Summer 2027)](https://sg.linkedin.com/jobs/view/intern-tax-financial-services-transfer-pricing-summer-2027-at-ey-4495915918) | Singapore, Singapore |
 | 2026-12-02 00:06 | 2027 | targetjobs UK | [2027 / EMEA / Birmingham / Corporate Planning & Management / Summer Analyst](https://uk.linkedin.com/jobs/view/2027-emea-birmingham-corporate-planning-management-summer-analyst-at-targetjobs-uk-4496631002) | Birmingham, England, United Kingdom |
