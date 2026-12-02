@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-02 12:54 | 2027 | Keppel (Fund Management & Investment) | [[Keppel Internship Programme 2027] Intern, DC Portfolio Management & Investor Relations (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-dc-portfolio-management-investor-relations-june-dec-2027-at-keppel-fund-management-investment-4494298108) | Singapore, Singapore |
 | 2026-12-02 12:39 | 2027 | Income Insurance Limited | [Summer Internship 2027 - Business Finance](https://sg.linkedin.com/jobs/view/summer-internship-2027-business-finance-at-income-insurance-limited-4497606047) | Singapore, Singapore |
 | 2026-12-02 12:02 | 2027 | Income Insurance Limited | [Summer Internship 2027 - Investment (Private Markets)](https://sg.linkedin.com/jobs/view/summer-internship-2027-investment-private-markets-at-income-insurance-limited-4497623941) | Singapore, Singapore |
 | 2026-12-02 08:30 | 2027 | Jefferies | [2027 Equities Sales & Trading Summer Analyst – High Touch Trading – Hong Kong](https://hk.linkedin.com/jobs/view/2027-equities-sales-trading-summer-analyst-%E2%80%93-high-touch-trading-%E2%80%93-hong-kong-at-jefferies-4495169063) | Hong Kong, Hong Kong SAR |
