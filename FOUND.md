@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-02 05:04 | 2027 | Keppel Ltd. | [[Keppel Internship Programme 2027] Intern, Treasury (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-treasury-june-dec-2027-at-keppel-ltd-4494290463) | Singapore, Singapore |
 | 2026-12-02 01:12 | 2027 | EY | [Intern - Tax, Financial Services (Transfer Pricing) (Summer 2027)](https://sg.linkedin.com/jobs/view/intern-tax-financial-services-transfer-pricing-summer-2027-at-ey-4495915918) | Singapore, Singapore |
 | 2026-12-02 00:06 | 2027 | targetjobs UK | [2027 / EMEA / Birmingham / Corporate Planning & Management / Summer Analyst](https://uk.linkedin.com/jobs/view/2027-emea-birmingham-corporate-planning-management-summer-analyst-at-targetjobs-uk-4496631002) | Birmingham, England, United Kingdom |
 | 2026-12-01 22:12 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029) - Transaction Advisory Services - Digital Value Creation - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Digital-Value-Creation----Multiple-Locations_R3821) | 2 Locations |
