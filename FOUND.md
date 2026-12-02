@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-02 00:06 | 2027 | targetjobs UK | [2027 / EMEA / Birmingham / Corporate Planning & Management / Summer Analyst](https://uk.linkedin.com/jobs/view/2027-emea-birmingham-corporate-planning-management-summer-analyst-at-targetjobs-uk-4496631002) | Birmingham, England, United Kingdom |
 | 2026-12-01 22:12 | IB-2028 | Houlihan Lokey | [Summer 2028 Financial Analyst (Class of 2029) - Transaction Advisory Services - Digital Value Creation - Multiple Locations](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Digital-Value-Creation----Multiple-Locations_R3821) | 2 Locations |
 | 2026-12-01 20:54 | IB-2028 | Citi | [Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028](https://jobs.citi.com/job/toronto/banking-investment-banking-summer-analyst-toronto-can-2028/287/104049605568) |  |
 | 2026-12-01 18:14 | 2027 | OMERS | [Intern, Infrastructure Investments Summer 2027](https://uk.linkedin.com/jobs/view/intern-infrastructure-investments-summer-2027-at-omers-4494890308) | London, England, United Kingdom |
