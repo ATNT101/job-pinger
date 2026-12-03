@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-03 17:13 | 2027 | Grant Thornton UK | [Commercial Audit 12 Month Placement Programme (Summer 2027) - Birmingham](https://uk.linkedin.com/jobs/view/commercial-audit-12-month-placement-programme-summer-2027-birmingham-at-grant-thornton-uk-4497307726) | Birmingham, England, United Kingdom |
 | 2026-12-03 16:42 | 2027 | Blackstone | [2027 Blackstone Real Estate Acquisitions Summer Analyst (London)](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Summer-Analyst--London-_43220-1) | London |
 | 2026-12-03 14:53 | 2027 | Citi | [Banking - Corporate Banking Corporates, Summer Analyst, Toronto - CAN, 2027](https://jobs.citi.com/job/toronto/banking-corporate-banking-corporates-summer-analyst-toronto-can-2027/287/93908517216) |  |
 | 2026-12-03 13:21 | 2027 | Bank of America | [Global Investment Banking Summer Analyst - 2027 - Singapore](https://sg.linkedin.com/jobs/view/global-investment-banking-summer-analyst-2027-singapore-at-bank-of-america-4497183182) | Singapore, Singapore |
