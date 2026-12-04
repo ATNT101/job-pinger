@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-04 17:29 | 2027 | targetjobs UK | [PGIM Global Wealth / 2027 Summer Internship](https://uk.linkedin.com/jobs/view/pgim-global-wealth-2027-summer-internship-at-targetjobs-uk-4497528798) | London Area, United Kingdom |
 | 2026-12-04 16:42 | 2027 | J.P. Morgan | [2027 – Firmwide – Switzerland Working Student – Asset Management Sales Support - Geneva](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813506) | Geneve, GE, Switzerland |
 | 2026-12-04 16:22 | 2027 | Capital One | [Intern, Financial Analyst - Summer 2027 (4 Month)](https://ca.linkedin.com/jobs/view/intern-financial-analyst-summer-2027-4-month-at-capital-one-4498546954) | Toronto, Ontario, Canada |
 | 2026-12-04 12:24 | 2027 | DV Trading LLC | [Trading Intern - Summer 2027 (DV Commodities)](https://uk.linkedin.com/jobs/view/trading-intern-summer-2027-dv-commodities-at-dv-trading-llc-4452719552) | London, England, United Kingdom |
