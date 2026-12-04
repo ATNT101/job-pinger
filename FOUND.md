@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-04 12:24 | 2027 | DV Trading LLC | [Trading Intern - Summer 2027 (DV Commodities)](https://uk.linkedin.com/jobs/view/trading-intern-summer-2027-dv-commodities-at-dv-trading-llc-4452719552) | London, England, United Kingdom |
 | 2026-12-04 04:24 | 2027 | targetjobs UK | [Asset Management Intern - London (July 2027 Start)](https://uk.linkedin.com/jobs/view/asset-management-intern-london-july-2027-start-at-targetjobs-uk-4495771405) | London Area, United Kingdom |
 | 2026-12-03 17:13 | 2027 | Grant Thornton UK | [Commercial Audit 12 Month Placement Programme (Summer 2027) - Birmingham](https://uk.linkedin.com/jobs/view/commercial-audit-12-month-placement-programme-summer-2027-birmingham-at-grant-thornton-uk-4497307726) | Birmingham, England, United Kingdom |
 | 2026-12-03 16:42 | 2027 | Blackstone | [2027 Blackstone Real Estate Acquisitions Summer Analyst (London)](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Summer-Analyst--London-_43220-1) | London |
