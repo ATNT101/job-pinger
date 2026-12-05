@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-05 13:32 | 2027 | Crédit Agricole CIB | [Jan 2027: Global Markets Trainee - Sales / Trading (One Year Contract)](https://hk.linkedin.com/jobs/view/jan-2027-global-markets-trainee-sales-trading-one-year-contract-at-cr%C3%A9dit-agricole-cib-4484667414) | Hong Kong, Hong Kong SAR |
 | 2026-12-05 00:11 | IB-2028 | TD Securities | [2028 Investment Banking Summer Analyst (Calgary)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Calgary-Alberta/XMLNAME-2028-Investment-Banking-Summer-Analyst--Calgary-_R_1526002) | Calgary, Alberta |
 | 2026-12-04 23:51 | IB-2028 | TD | [2028 Investment Banking Summer Analyst (Calgary)](https://ca.linkedin.com/jobs/view/2028-investment-banking-summer-analyst-calgary-at-td-4498821919) | Calgary, Alberta, Canada |
 | 2026-12-04 23:20 | 2027 | QuadReal Property Group | [Canadian Debt Investments, Summer 2027 - Vancouver (Co-op/Internship) - 4 Months](https://ca.linkedin.com/jobs/view/canadian-debt-investments-summer-2027-vancouver-co-op-internship-4-months-at-quadreal-property-group-4498811720) | Vancouver, British Columbia, Canada |
