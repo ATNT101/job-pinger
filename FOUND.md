@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-05 16:58 | 2027 | targetjobs UK | [2027 UK Treasury Summer Internship](https://uk.linkedin.com/jobs/view/2027-uk-treasury-summer-internship-at-targetjobs-uk-4498917419) | London Area, United Kingdom |
 | 2026-12-05 13:53 | 2027 | JLL | [Capital Markets Intern - London (July 2027 Start)](https://uk.linkedin.com/jobs/view/capital-markets-intern-london-july-2027-start-at-jll-4496741152) | London, England, United Kingdom |
 | 2026-12-05 13:53 | 2027 | JLL | [Asset Management Intern - London (July 2027 Start)](https://uk.linkedin.com/jobs/view/asset-management-intern-london-july-2027-start-at-jll-4496724744) | London, England, United Kingdom |
 | 2026-12-05 13:32 | 2027 | Crédit Agricole CIB | [Jan 2027: Global Markets Trainee - Sales / Trading (One Year Contract)](https://hk.linkedin.com/jobs/view/jan-2027-global-markets-trainee-sales-trading-one-year-contract-at-cr%C3%A9dit-agricole-cib-4484667414) | Hong Kong, Hong Kong SAR |
