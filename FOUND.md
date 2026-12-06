@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-06 02:06 | 2027 | Time Seventeen | [Finance Intern (Capital Markets, Option), 2027](https://hk.linkedin.com/jobs/view/finance-intern-capital-markets-option-2027-at-time-seventeen-4497757912) | Hong Kong SAR |
 | 2026-12-05 16:58 | 2027 | targetjobs UK | [2027 UK Treasury Summer Internship](https://uk.linkedin.com/jobs/view/2027-uk-treasury-summer-internship-at-targetjobs-uk-4498917419) | London Area, United Kingdom |
 | 2026-12-05 13:53 | 2027 | JLL | [Capital Markets Intern - London (July 2027 Start)](https://uk.linkedin.com/jobs/view/capital-markets-intern-london-july-2027-start-at-jll-4496741152) | London, England, United Kingdom |
 | 2026-12-05 13:53 | 2027 | JLL | [Asset Management Intern - London (July 2027 Start)](https://uk.linkedin.com/jobs/view/asset-management-intern-london-july-2027-start-at-jll-4496724744) | London, England, United Kingdom |
