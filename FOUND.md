@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-08 05:39 | 2027 | targetjobs UK | [Private Capital Audit 12 Month Placement Programme (Summer 2027) - Reading](https://uk.linkedin.com/jobs/view/private-capital-audit-12-month-placement-programme-summer-2027-reading-at-targetjobs-uk-4498681032) | Reading, England, United Kingdom |
 | 2026-12-07 10:01 | 2027 | Standard Chartered | [Transaction Services Intern Hong Kong 2027](https://hk.linkedin.com/jobs/view/transaction-services-intern-hong-kong-2027-at-standard-chartered-4499219984) | Hong Kong SAR |
 | 2026-12-06 18:18 | ? | PwC | [Deals - Corporate Finance Summer Internship (May - Aug 27)](https://sg.linkedin.com/jobs/view/deals-corporate-finance-summer-internship-may-aug-27-at-pwc-4496405681) | Singapore, Singapore |
 | 2026-12-06 18:18 | ? | PwC | [One Deals Summer Internship (May - Aug 27)](https://sg.linkedin.com/jobs/view/one-deals-summer-internship-may-aug-27-at-pwc-4496417277) | Singapore, Singapore |
