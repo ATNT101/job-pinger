@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-09 00:44 | 2027 | ACCA Careers | [2027 Audit & Assurance Summer Internship Programme - NI](https://uk.linkedin.com/jobs/view/2027-audit-assurance-summer-internship-programme-ni-at-acca-careers-4497738543) | Belfast, Northern Ireland, United Kingdom |
 | 2026-12-08 22:09 | 2027 | BlackRock | [2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London](https://uk.linkedin.com/jobs/view/2027-quantitative-masters-internship-programme-investments-quantitative-investing-london-at-blackrock-4468685606) | London, England, United Kingdom |
 | 2026-12-08 13:48 | 2027 | KPMG Canada | [QC- Services-conseils transactionnel - Stagiaire Financement corporatif – Fusions & Acquisitions / 2027](https://ca.linkedin.com/jobs/view/qc-services-conseils-transactionnel-stagiaire-financement-corporatif-%E2%80%93-fusions-acquisitions-2027-at-kpmg-canada-4499428986) | Québec, Quebec, Canada |
 | 2026-12-08 06:51 | 2027 | KPMG Canada | [QC - Services-conseils transactionnel - Stagiaire Opérations Fusions & Acquisitions - 2027](https://ca.linkedin.com/jobs/view/qc-services-conseils-transactionnel-stagiaire-op%C3%A9rations-fusions-acquisitions-2027-at-kpmg-canada-4499436727) | Montreal, Quebec, Canada |
