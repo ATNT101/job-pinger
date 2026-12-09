@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-09 10:48 | 2027 | targetjobs UK | [Commercial Audit 12 Month Placement Programme (Summer 2027) - Birmingham](https://uk.linkedin.com/jobs/view/commercial-audit-12-month-placement-programme-summer-2027-birmingham-at-targetjobs-uk-4499076580) | Birmingham, England, United Kingdom |
 | 2026-12-09 06:35 | 2027 | KPMG Canada | [QC - Deal Advisory - Intern Corporate finance – Mergers & Acquisitions / 2027](https://ca.linkedin.com/jobs/view/qc-deal-advisory-intern-corporate-finance-%E2%80%93-mergers-acquisitions-2027-at-kpmg-canada-4499436725) | Québec, Quebec, Canada |
 | 2026-12-09 00:44 | 2027 | ACCA Careers | [2027 Audit & Assurance Summer Internship Programme - NI](https://uk.linkedin.com/jobs/view/2027-audit-assurance-summer-internship-programme-ni-at-acca-careers-4497738543) | Belfast, Northern Ireland, United Kingdom |
 | 2026-12-08 22:09 | 2027 | BlackRock | [2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London](https://uk.linkedin.com/jobs/view/2027-quantitative-masters-internship-programme-investments-quantitative-investing-london-at-blackrock-4468685606) | London, England, United Kingdom |
