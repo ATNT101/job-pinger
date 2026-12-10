@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-10 22:51 | 2027 | Deloitte | [Analyst Intern, Infrastructure & Project Finance - Summer 2027 - Multiple Locations](https://ca.linkedin.com/jobs/view/analyst-intern-infrastructure-project-finance-summer-2027-multiple-locations-at-deloitte-4501053208) | Toronto, Ontario, Canada |
 | 2026-12-10 13:59 | ? | Manulife | [Summer Internship: Intern, Investment](https://sg.linkedin.com/jobs/view/summer-internship-intern-investment-at-manulife-4499639884) | Singapore, Singapore |
 | 2026-12-10 12:26 | ? | Manulife | [Summer Internship : Intern, Corporate Finance](https://sg.linkedin.com/jobs/view/summer-internship-intern-corporate-finance-at-manulife-4499645500) | Singapore, Singapore |
 | 2026-12-10 11:50 | 2027 | Citi | [Banking, Corporate Banking, Placement Analyst, Amsterdam - The Netherlands, 2027](https://jobs.citi.com/job/amsterdam/banking-corporate-banking-placement-analyst-amsterdam-the-netherlands-2027/287/104421074768) |  |
