@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-10 12:26 | ? | Manulife | [Summer Internship : Intern, Corporate Finance](https://sg.linkedin.com/jobs/view/summer-internship-intern-corporate-finance-at-manulife-4499645500) | Singapore, Singapore |
 | 2026-12-10 11:50 | 2027 | Citi | [Banking, Corporate Banking, Placement Analyst, Amsterdam - The Netherlands, 2027](https://jobs.citi.com/job/amsterdam/banking-corporate-banking-placement-analyst-amsterdam-the-netherlands-2027/287/104421074768) |  |
 | 2026-12-10 11:30 | 2027 | Deloitte | [Analyste stagiaire, Évaluation & modélisation - Été 2027 - Emplacements multiples](https://ca.linkedin.com/jobs/view/analyste-stagiaire-%C3%A9valuation-mod%C3%A9lisation-%C3%A9t%C3%A9-2027-emplacements-multiples-at-deloitte-4498719487) | Toronto, Ontario, Canada |
 | 2026-12-10 11:30 | 2027 | Deloitte | [Stagiaire, Transformation des transactions et intégration après fusion - Été 2027 - Lieux multiples](https://ca.linkedin.com/jobs/view/stagiaire-transformation-des-transactions-et-int%C3%A9gration-apr%C3%A8s-fusion-%C3%A9t%C3%A9-2027-lieux-multiples-at-deloitte-4498713737) | Toronto, Ontario, Canada |
