@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-10 11:30 | 2027 | Deloitte | [Analyste stagiaire, Évaluation & modélisation - Été 2027 - Emplacements multiples](https://ca.linkedin.com/jobs/view/analyste-stagiaire-%C3%A9valuation-mod%C3%A9lisation-%C3%A9t%C3%A9-2027-emplacements-multiples-at-deloitte-4498719487) | Toronto, Ontario, Canada |
+| 2026-12-10 11:30 | 2027 | Deloitte | [Stagiaire, Transformation des transactions et intégration après fusion - Été 2027 - Lieux multiples](https://ca.linkedin.com/jobs/view/stagiaire-transformation-des-transactions-et-int%C3%A9gration-apr%C3%A8s-fusion-%C3%A9t%C3%A9-2027-lieux-multiples-at-deloitte-4498713737) | Toronto, Ontario, Canada |
 | 2026-12-10 10:43 | 2027 | Deloitte | [Analyst Intern, Valuations and Modelling - Summer 2027 - Multiple Locations](https://ca.linkedin.com/jobs/view/analyst-intern-valuations-and-modelling-summer-2027-multiple-locations-at-deloitte-4498715342) | Toronto, Ontario, Canada |
 | 2026-12-10 07:33 | 2027 | Wells Fargo | [2027 CIB Commercial Real Estate Internship Program – Early Careers​](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924) | 2 Locations |
 | 2026-12-09 22:16 | 2027 | CIBC (campus) | [Campus Event: In-Person Capital Markets Networking Night, Summer 2028 (Jan 7th, 2027)](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Campus-Event--In-Person-Capital-Markets-Networking-Night--Summer-2028--Jan-7th--2027-_2625744) | Toronto, ON |
