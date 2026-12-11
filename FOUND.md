@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-11 21:16 | IB-2028 | TD Securities | [Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912) | Toronto, Ontario |
 | 2026-12-11 16:22 | 2027 | Deloitte | [Analyst Intern, Corporate Finance - Summer 2027 - Multiple Locations](https://ca.linkedin.com/jobs/view/analyst-intern-corporate-finance-summer-2027-multiple-locations-at-deloitte-4498721068) | Toronto, Ontario, Canada |
 | 2026-12-11 05:22 | 2027 | targetjobs UK | [2027 / EMEA / London / Asset Management, Change Management / Summer Analyst](https://uk.linkedin.com/jobs/view/2027-emea-london-asset-management-change-management-summer-analyst-at-targetjobs-uk-4498002314) | London Area, United Kingdom |
 | 2026-12-11 04:21 | 2027 | targetjobs UK | [Investments Internship - Summer 2027 (10K Internship Scheme)](https://uk.linkedin.com/jobs/view/investments-internship-summer-2027-10k-internship-scheme-at-targetjobs-uk-4499781936) | London Area, United Kingdom |
