@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-11 00:24 | 2027 | Mackenzie Investments | [Summer Intern 2027 - Global Macro Research Analyst](https://ca.linkedin.com/jobs/view/summer-intern-2027-global-macro-research-analyst-at-mackenzie-investments-4501038801) | Greater Toronto Area, Canada |
 | 2026-12-10 22:56 | 2027 | Mackenzie Investments | [Summer Intern 2027 - Fund Financial Reporting](https://ca.linkedin.com/jobs/view/summer-intern-2027-fund-financial-reporting-at-mackenzie-investments-4501039763) | Greater Toronto Area, Canada |
 | 2026-12-10 22:51 | 2027 | Deloitte | [Analyst Intern, Infrastructure & Project Finance - Summer 2027 - Multiple Locations](https://ca.linkedin.com/jobs/view/analyst-intern-infrastructure-project-finance-summer-2027-multiple-locations-at-deloitte-4501053208) | Toronto, Ontario, Canada |
 | 2026-12-10 13:59 | ? | Manulife | [Summer Internship: Intern, Investment](https://sg.linkedin.com/jobs/view/summer-internship-intern-investment-at-manulife-4499639884) | Singapore, Singapore |
