@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-13 20:50 | 2027 | PwC | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-4500208826) | Singapore, Singapore |
+| 2026-12-13 20:50 | 2027 | PwC Singapore | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-singapore-4499309328) | Singapore |
 | 2026-12-11 23:50 | IB-2028 | TD | [Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)](https://ca.linkedin.com/jobs/view/bridging-the-gap-canada-program-2028-investment-banking-summer-analyst-toronto-at-td-4501558116) | Toronto, Ontario, Canada |
 | 2026-12-11 21:16 | IB-2028 | TD Securities | [Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912) | Toronto, Ontario |
 | 2026-12-11 16:22 | 2027 | Deloitte | [Analyst Intern, Corporate Finance - Summer 2027 - Multiple Locations](https://ca.linkedin.com/jobs/view/analyst-intern-corporate-finance-summer-2027-multiple-locations-at-deloitte-4498721068) | Toronto, Ontario, Canada |
