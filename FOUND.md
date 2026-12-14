@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 08:25 | 2027 | Royal Bank of Canada | [Quantitative Technology Services Co-op - Capital Markets (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Toronto, ON, Canada |
 | 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - Financial Planner Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-ON/608859817/) |  |
 | 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - ScotiaMcLeod National Supervision Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-ScotiaMcLeod-National-Supervision-InternshipCo-op-Summer-2027-ON/608855417/) |  |
 | 2026-12-14 05:19 | 2027 | Scotiabank | [Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027 - Anjou](https://jobs.scotiabank.com/job/Anjou-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-Anjou-QC/608884117/) |  |
