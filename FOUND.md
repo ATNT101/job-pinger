@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 16:51 | 2027 | Scotiabank | [Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-ON/608942617/) |  |
 | 2026-12-14 16:10 | 2027 | Scotiabank | [GBM - Business Risk Management - Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Business-Risk-Management-InternshipCo-op-Summer-2027-ON/608938517/) |  |
 | 2026-12-14 16:10 | 2027 | Scotiabank | [Cedar Leaf Capital Inc. - Debt Capital Markets Intern/Co-Op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Cedar-Leaf-Capital-Inc_-Debt-Capital-Markets-InternCo-Op-Summer-2027-ON/608938917/) |  |
 | 2026-12-14 15:59 | 2027 | Scotiabank | [GBM - GCM Banking Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-GCM-Banking-InternshipCo-op-Summer-2027-ON/608938217/) |  |
