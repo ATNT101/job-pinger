@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 21:57 | 2027 | RBC | [Summer 2027 Student - Mid-Market M&A Internship, Commercial Banking](https://ca.linkedin.com/jobs/view/summer-2027-student-mid-market-m-a-internship-commercial-banking-at-rbc-4502250086) | Toronto, Ontario, Canada |
+| 2026-12-14 21:57 | 2027 | RBC | [2027 Capital Markets, Global Investment Banking, Real Estate (Property Brokerage) Summer Analyst (4 Months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-global-investment-banking-real-estate-property-brokerage-summer-analyst-4-months-at-rbc-4502250088) | Toronto, Ontario, Canada |
 | 2026-12-14 21:41 | 2027 | PwC Singapore | [Consulting - Financial Crime Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-financial-crime-mid-year-internship-may-to-july-2027-at-pwc-singapore-4500648375) | Singapore |
 | 2026-12-14 21:41 | 2027 | Scotiabank | [Velocity - Tangerine Finance Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Finance-InternshipCo-op-Summer-2027-ON/608971817/) |  |
 | 2026-12-14 18:45 | 2027 | Scotiabank | [Canadian Banking - Strategy and Projects Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Strategy-and-Projects-InternshipCo-op-Summer-2027-ON/608954117/) |  |
