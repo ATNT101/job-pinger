@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 15:59 | 2027 | Scotiabank | [GBM - GCM Banking Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-GCM-Banking-InternshipCo-op-Summer-2027-ON/608938217/) |  |
+| 2026-12-14 15:59 | 2027 | Scotiabank | [GBM - Regulatory Business Initiatives Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Regulatory-Business-Initiatives-InternshipCo-op-Summer-2027-ON/608938417/) |  |
 | 2026-12-14 15:39 | 2027 | Citi | [Banking, Corporate Banking, Placement Analyst, Madrid - Spain, 2027 - June Start](https://jobs.citi.com/job/madrid/banking-corporate-banking-placement-analyst-madrid-spain-2027-june-start/287/104598262784) |  |
 | 2026-12-14 15:39 | 2027 | RBC (global) | [2027 Summer - ECCO, Process Risk COE Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Process-Risk-COE-Intern--4-Months-_R-0000194379) | TORONTO, Ontario, Canada |
 | 2026-12-14 14:57 | 2027 | Scotiabank | [ASPIRE Commercial Banking - National Office - Summer 2027 Co-op / Internship (Toronto)](https://jobs.scotiabank.com/job/Toronto-ASPIRE-Commercial-Banking-National-Office-Summer-2027-Co-op-Internship-%28Toronto%29-ON/608927417/) |  |
