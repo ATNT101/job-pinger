@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 21:41 | 2027 | PwC Singapore | [Consulting - Financial Crime Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-financial-crime-mid-year-internship-may-to-july-2027-at-pwc-singapore-4500648375) | Singapore |
+| 2026-12-14 21:41 | 2027 | Scotiabank | [Velocity - Tangerine Finance Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Finance-InternshipCo-op-Summer-2027-ON/608971817/) |  |
 | 2026-12-14 18:45 | 2027 | Scotiabank | [Canadian Banking - Strategy and Projects Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Strategy-and-Projects-InternshipCo-op-Summer-2027-ON/608954117/) |  |
 | 2026-12-14 18:45 | 2027 | Scotiabank | [Canadian Banking - Finance Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Finance-InternshipCo-op-Summer-2027-ON/608954717/) |  |
 | 2026-12-14 18:24 | 2027 | Scotiabank | [ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Montreal)](https://jobs.scotiabank.com/job/Montreal-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Montreal%29-QC/608953217/) |  |
