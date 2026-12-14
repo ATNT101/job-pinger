@@ -2,6 +2,14 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - Financial Planner Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-ON/608859817/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - ScotiaMcLeod National Supervision Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-ScotiaMcLeod-National-Supervision-InternshipCo-op-Summer-2027-ON/608855417/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027 - Anjou](https://jobs.scotiabank.com/job/Anjou-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-Anjou-QC/608884117/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - ScotiaMcLeod Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-ScotiaMcLeod-InternshipCo-op-Summer-2027-ON/608855017/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - Data Analytics Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - Strategy & Projects Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Strategy-&-Projects-InternshipCo-op-Summer-2027-ON/608748317/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - ScotiaMcLeod Internship/Co-op (Victoria, BC) - Summer 2027](https://jobs.scotiabank.com/job/Victoria-Wealth-Management-ScotiaMcLeod-InternshipCo-op-%28Victoria%2C-BC%29-Summer-2027-BC/608750117/) |  |
+| 2026-12-14 05:19 | 2027 | Scotiabank 2027 | [Services bancaires canadiens - Stage en Financement Automobile - Été 2027 - Anjou](https://jobs.scotiabank.com/job/Anjou-Services-bancaires-canadiens-Stage-en-Financement-Automobile-%C3%89t%C3%A9-2027-Anjou-QC/608884017/) |  |
 | 2026-12-14 04:23 | 2027 | RBC Dominion Securities | [2027 Wealth Management, Summer Finance Analyst (4-16 months)- EN](https://ca.linkedin.com/jobs/view/2027-wealth-management-summer-finance-analyst-4-16-months-en-at-rbc-dominion-securities-4501912446) | Montreal, Quebec, Canada |
 | 2026-12-13 20:50 | 2027 | PwC | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-4500208826) | Singapore, Singapore |
 | 2026-12-13 20:50 | 2027 | PwC Singapore | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-singapore-4499309328) | Singapore |
