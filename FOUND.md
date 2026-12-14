@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 11:05 | 2027 | Scotiabank | [Wealth Management - Finance Internship/Co-op - Summer 2027](https://ca.linkedin.com/jobs/view/wealth-management-finance-internship-co-op-summer-2027-at-scotiabank-4500978458) | Toronto, Ontario, Canada |
 | 2026-12-14 10:02 | 2027 | RBC Dominion Securities | [2027 Wealth Management, Summer Finance Analyst (4-16 months)](https://ca.linkedin.com/jobs/view/2027-wealth-management-summer-finance-analyst-4-16-months-at-rbc-dominion-securities-4501940544) | Toronto, Ontario, Canada |
 | 2026-12-14 08:25 | 2027 | Royal Bank of Canada | [Quantitative Technology Services Co-op - Capital Markets (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Toronto, ON, Canada |
 | 2026-12-14 05:19 | 2027 | Scotiabank | [Wealth Management - Financial Planner Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-ON/608859817/) |  |
