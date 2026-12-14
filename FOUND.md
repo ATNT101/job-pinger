@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 04:23 | 2027 | RBC Dominion Securities | [2027 Wealth Management, Summer Finance Analyst (4-16 months)- EN](https://ca.linkedin.com/jobs/view/2027-wealth-management-summer-finance-analyst-4-16-months-en-at-rbc-dominion-securities-4501912446) | Montreal, Quebec, Canada |
 | 2026-12-13 20:50 | 2027 | PwC | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-4500208826) | Singapore, Singapore |
 | 2026-12-13 20:50 | 2027 | PwC Singapore | [Consulting - Finance Transformation Mid Year Internship (May to July 2027)](https://sg.linkedin.com/jobs/view/consulting-finance-transformation-mid-year-internship-may-to-july-2027-at-pwc-singapore-4499309328) | Singapore |
 | 2026-12-11 23:50 | IB-2028 | TD | [Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)](https://ca.linkedin.com/jobs/view/bridging-the-gap-canada-program-2028-investment-banking-summer-analyst-toronto-at-td-4501558116) | Toronto, Ontario, Canada |
