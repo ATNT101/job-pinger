@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 18:24 | 2027 | Scotiabank | [ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Montreal)](https://jobs.scotiabank.com/job/Montreal-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Montreal%29-QC/608953217/) |  |
 | 2026-12-14 17:22 | 2027 | Scotiabank | [Canadian Banking - Administration & Support Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Administration-&-Support-InternshipCo-op-Summer-2027-ON/608946617/) |  |
 | 2026-12-14 16:51 | 2027 | Scotiabank | [Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-ON/608942617/) |  |
 | 2026-12-14 16:10 | 2027 | Scotiabank | [GBM - Business Risk Management - Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Business-Risk-Management-InternshipCo-op-Summer-2027-ON/608938517/) |  |
