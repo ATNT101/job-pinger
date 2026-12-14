@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-14 14:47 | 2027 | Scotiabank | [ASPIRE Commercial Banking - National Accounts - Summer 2027 Co-op / Internship (Calgary)](https://jobs.scotiabank.com/job/Calgary-ASPIRE-Commercial-Banking-National-Accounts-Summer-2027-Co-op-Internship-%28Calgary%29-AB/608927117/) |  |
 | 2026-12-14 11:25 | 2027 | RBC (global) | [2027 Wealth Management, Summer Finance Analyst (4-16 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Finance-Analyst--4-16-months-_R-0000194757-1) | 2 Locations |
 | 2026-12-14 11:25 | 2027 | RBC (global) | [2027 Wealth Management, Summer Administrative Assistant (4-16 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-Wealth-Management--Summer-Administrative-Assistant--4-16-months-_R-0000194795-1) | 5 Locations |
 | 2026-12-14 11:25 | 2027 | RBC (global) | [2027 Wealth Management, Summer Digital Strategy and Communications (4-16 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Digital-Strategy-and-Communications--4-16-months-_R-0000194767-1) | 2 Locations |
