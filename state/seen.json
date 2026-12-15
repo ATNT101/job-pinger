@@ -2516,6 +2516,10 @@
   "d": "2026-11-09",
   "t": "rbcglobalrbcopenhousefinancialplanningwednesdayjanuary13th2027"
  },
+ "wd:rbc:R-0000193530": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketsglobalcreditsummeranalyst4months"
+ },
  "wd:rbc:R-0000193878": {
   "d": "2026-12-01",
   "t": "rbcearlytalent2028capitalmarketsglobalinvestmentbankingsummeranalyst4months"
@@ -2527,6 +2531,34 @@
  "wd:rbc:R-0000194379": {
   "d": "2026-12-14",
   "t": "rbcglobal2027summereccoprocessriskcoeintern4months"
+ },
+ "wd:rbc:R-0000194573": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027cfosummerhqlaportfoliomanagementinterncoop4months"
+ },
+ "wd:rbc:R-0000194688": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027cfosummerfinancialanalystalmmacrohedging4months"
+ },
+ "wd:rbc:R-0000194709": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentprojectdeliveryspecialistpersonalbanking"
+ },
+ "wd:rbc:R-0000194714": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentriskgovernancepersonalbanking"
+ },
+ "wd:rbc:R-0000194734": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027personalbankingnorthwesternontario"
+ },
+ "wd:rbc:R-0000194736": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027personalbankingclientadvisorinternsaskatchewan"
+ },
+ "wd:rbc:R-0000194737": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027personalbankingclientadvisorinternmanitoba"
  },
  "wd:rbc:R-0000194757": {
   "d": "2026-12-14",
@@ -2544,6 +2576,42 @@
   "d": "2026-12-14",
   "t": "rbcglobal2027wealthmanagementsummeradministrativeassistant416months"
  },
+ "wd:rbc:R-0000194848": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027cfosummerfinancialanalystopportunities416months"
+ },
+ "wd:rbc:R-0000194942": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketscoogroupsummeranalyst4months"
+ },
+ "wd:rbc:R-0000194950": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketscoogroupsummeranalyst4months"
+ },
+ "wd:rbc:R-0000194953": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketsglobaltransactionbankingclientmanagementsummeranalyst4months"
+ },
+ "wd:rbc:R-0000195022": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentstrategyanalystcommercialbanking"
+ },
+ "wd:rbc:R-0000195023": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentfinancialanalystcommercialbanking"
+ },
+ "wd:rbc:R-0000195025": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentclientrelationshipcommercialbanking"
+ },
+ "wd:rbc:R-0000195030": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentmidmarketmainternshipcommercialbanking"
+ },
+ "wd:rbc:R-0000195032": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalentsummer2027studentrealestatemarketsfinancespecialistcommercialbanking"
+ },
  "wd:rbc:R-0000195057": {
   "d": "2026-12-14",
   "t": "rbcglobal2027wealthmanagementsummerfinanceanalyst416months"
@@ -2551,6 +2619,30 @@
  "wd:rbc:R-0000195058": {
   "d": "2026-12-14",
   "t": "rbcglobal2027wealthmanagementsummeradministrativeassistant416months"
+ },
+ "wd:rbc:R-0000195084": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2028capitalmarketsglobalinvestmentbankingsummeranalyst4months"
+ },
+ "wd:rbc:R-0000195086": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2028capitalmarketsglobalmarketsprogramsummeranalyst4months"
+ },
+ "wd:rbc:R-0000195090": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2028capitalmarketsglobalmarketsprogramsummeranalyst4months"
+ },
+ "wd:rbc:R-0000195092": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2028capitalmarketsglobalinvestmentbankingsummeranalyst4months"
+ },
+ "wd:rbc:R-0000195116": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketscoogroupsummerjuniortradesupportanalyst16monthscoop"
+ },
+ "wd:rbc:R-0000195170": {
+  "d": "2026-12-15",
+  "t": "rbcearlytalent2027capitalmarketsglobalinvestmentbankingrealestatepropertybrokeragesummeranalyst4months"
  },
  "wd:td:R_1508101": {
   "d": "2026-10-27",
