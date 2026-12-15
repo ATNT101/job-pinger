@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-15 05:45 | 2027 | Scotiabank | [Global Wealth Management - Linguistic Services Internship/Co-op - Summer 2027 - Québec Region](https://jobs.scotiabank.com/job/Abbotsford-Global-Wealth-Management-Linguistic-Services-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/608976217/) |  |
 | 2026-12-15 04:54 | IB-2028 | RBC (early talent) | [2028 Capital Markets, Global Markets Program Summer Analyst (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/CALGARY-Alberta-Canada/XMLNAME-2028-Capital-Markets--Global-Markets-Program-Summer-Analyst--4-Months-_R-0000195090) | CALGARY, Alberta, Canada |
 | 2026-12-15 04:54 | 2027 | RBC (early talent) | [2027 Capital Markets, Global Investment Banking, Real Estate (Property Brokerage) Summer Analyst (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Investment-Banking--Real-Estate--Property-Brokerage--Summer-Analyst--4-Months-_R-0000195170-1) | TORONTO, Ontario, Canada |
 | 2026-12-15 04:54 | 2027 | RBC (early talent) | [Summer 2027 Student - Strategy Analyst, Commercial Banking](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Strategy-Analyst--Commercial-Banking_R-0000195022-1) | TORONTO, Ontario, Canada |
