@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-15 00:31 | 2027 | RBC | [2027 Capital Markets, COO Group, Summer Junior Trade Support Analyst (16 Months, Co-op)](https://ca.linkedin.com/jobs/view/2027-capital-markets-coo-group-summer-junior-trade-support-analyst-16-months-co-op-at-rbc-4502242528) | Toronto, Ontario, Canada |
 | 2026-12-14 22:12 | IB-2028 | RBC | [2028 Capital Markets, Global Markets Program Summer Analyst (4 Months)](https://ca.linkedin.com/jobs/view/2028-capital-markets-global-markets-program-summer-analyst-4-months-at-rbc-4502245299) | Toronto, Ontario, Canada |
 | 2026-12-14 21:57 | 2027 | RBC | [Summer 2027 Student - Mid-Market M&A Internship, Commercial Banking](https://ca.linkedin.com/jobs/view/summer-2027-student-mid-market-m-a-internship-commercial-banking-at-rbc-4502250086) | Toronto, Ontario, Canada |
 | 2026-12-14 21:57 | 2027 | RBC | [2027 Capital Markets, Global Investment Banking, Real Estate (Property Brokerage) Summer Analyst (4 Months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-global-investment-banking-real-estate-property-brokerage-summer-analyst-4-months-at-rbc-4502250088) | Toronto, Ontario, Canada |
