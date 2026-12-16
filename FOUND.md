@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-16 10:51 | 2027 | KPMG Singapore | [Deal Advisory - Valuation / Mid-year Internship (May 2027 to Jul 2027)](https://sg.linkedin.com/jobs/view/deal-advisory-valuation-mid-year-internship-may-2027-to-jul-2027-at-kpmg-singapore-4503053790) | Singapore, Singapore |
 | 2026-12-16 04:33 | ? | targetjobs UK | [Advisory - Transaction Services - Mergers & Acquisitions - Summer Vacation Scheme - Manchester](https://uk.linkedin.com/jobs/view/advisory-transaction-services-mergers-acquisitions-summer-vacation-scheme-manchester-at-targetjobs-uk-4501858611) | Manchester, England, United Kingdom |
 | 2026-12-15 05:55 | 2027 | Deloitte | [Analyst, Corporate Development - 2027 Co-op/Intern - Toronto](https://ca.linkedin.com/jobs/view/analyst-corporate-development-2027-co-op-intern-toronto-at-deloitte-4502297773) | Toronto, Ontario, Canada |
 | 2026-12-15 05:45 | 2027 | Scotiabank | [Global Wealth Management - Linguistic Services Internship/Co-op - Summer 2027 - Québec Region](https://jobs.scotiabank.com/job/Abbotsford-Global-Wealth-Management-Linguistic-Services-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/608976217/) |  |
