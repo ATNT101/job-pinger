@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-16 23:58 | 2027 | RBC (early talent) | [Summer 2027, Personal Banking- Client Advisor Student Intern, Greater Vancouver Region](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/VANCOUVER-British-Columbia-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern--Greater-Vancouver-Region_R-0000194721-1) | 4 Locations |
 | 2026-12-16 20:16 | 2027 | TD Securities | [Risk Management Intern/Co-op (Summer 2027)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Risk-Management-Intern-Co-op--Summer-2027-_R_1506858) | Toronto, Ontario |
 | 2026-12-16 18:00 | 2027 | RBC (early talent) | [2027 Summer, Financial Analyst, Insurance (8 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Summer--Financial-Analyst--Insurance--8-Months-_R-0000194711) | MISSISSAUGA, Ontario, Canada |
 | 2026-12-16 18:00 | 2027 | RBC (early talent) | [2027 Summer, Relationship Manager Summer Intern, Business Markets](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/BRANDON-Manitoba-Canada/XMLNAME-2027-Summer--Relationship-Manager-Summer-Intern--Business-Markets_R-0000194927-1) | 2 Locations |
