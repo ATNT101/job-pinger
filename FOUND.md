@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-16 18:00 | 2027 | RBC (early talent) | [2027 Summer, Financial Analyst, Insurance (8 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Summer--Financial-Analyst--Insurance--8-Months-_R-0000194711) | MISSISSAUGA, Ontario, Canada |
+| 2026-12-16 18:00 | 2027 | RBC (early talent) | [2027 Summer, Relationship Manager Summer Intern, Business Markets](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/BRANDON-Manitoba-Canada/XMLNAME-2027-Summer--Relationship-Manager-Summer-Intern--Business-Markets_R-0000194927-1) | 2 Locations |
 | 2026-12-16 16:16 | 2027 | Scotiabank | [Wealth Management - Financial Planner Internship/Co-op - Summer 2027 - Québec Region](https://jobs.scotiabank.com/job/Abbotsford-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/609034517/) |  |
 | 2026-12-16 14:44 | 2027 | KPMG Singapore | [Deal Advisory - Transaction Services / Mid-Year Internship (May 2027 to Jul 2027)](https://sg.linkedin.com/jobs/view/deal-advisory-transaction-services-mid-year-internship-may-2027-to-jul-2027-at-kpmg-singapore-4503073010) | Singapore, Singapore |
 | 2026-12-16 14:28 | 2027 | KPMG Singapore | [Deal Advisory - Merger & Acquisition / Mid-Year Internship (May 2027 to Jul 2027)](https://sg.linkedin.com/jobs/view/deal-advisory-merger-acquisition-mid-year-internship-may-2027-to-jul-2027-at-kpmg-singapore-4503067242) | Singapore, Singapore |
