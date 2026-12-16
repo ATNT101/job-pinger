@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-16 12:54 | 2027 | Challenge Elites | [2027 Wealth Management Trainee / Internship (Fresh Grad & IANG are Welcomed)](https://hk.linkedin.com/jobs/view/2027-wealth-management-trainee-internship-fresh-grad-iang-are-welcomed-at-challenge-elites-4502115162) | Kowloon, Hong Kong SAR |
 | 2026-12-16 10:51 | 2027 | KPMG Singapore | [Deal Advisory - Valuation / Mid-year Internship (May 2027 to Jul 2027)](https://sg.linkedin.com/jobs/view/deal-advisory-valuation-mid-year-internship-may-2027-to-jul-2027-at-kpmg-singapore-4503053790) | Singapore, Singapore |
 | 2026-12-16 04:33 | ? | targetjobs UK | [Advisory - Transaction Services - Mergers & Acquisitions - Summer Vacation Scheme - Manchester](https://uk.linkedin.com/jobs/view/advisory-transaction-services-mergers-acquisitions-summer-vacation-scheme-manchester-at-targetjobs-uk-4501858611) | Manchester, England, United Kingdom |
 | 2026-12-15 05:55 | 2027 | Deloitte | [Analyst, Corporate Development - 2027 Co-op/Intern - Toronto](https://ca.linkedin.com/jobs/view/analyst-corporate-development-2027-co-op-intern-toronto-at-deloitte-4502297773) | Toronto, Ontario, Canada |
