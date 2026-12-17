@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-17 11:09 | IB-2028 | Castleton Commodities International | [CCI UK Coffee Chats: Commodities Trading Summer Analyst Internship Programme (Summer 2028)](https://uk.linkedin.com/jobs/view/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-at-castleton-commodities-international-4501641414) | London, England, United Kingdom |
 | 2026-12-17 05:39 | 2027 | targetjobs UK | [Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://uk.linkedin.com/jobs/view/intern-antitrust-competition-economics-practice-summer-2027-at-targetjobs-uk-4502310898) | London Area, United Kingdom |
 | 2026-12-17 05:35 | 2027 | MUFG | [MUFG Analyst Programme 2027 – Global Corporate Banking](https://hk.linkedin.com/jobs/view/mufg-analyst-programme-2027-%E2%80%93-global-corporate-banking-at-mufg-4503411674) | Hong Kong, Hong Kong SAR |
 | 2026-12-17 03:51 | 2027 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative (Summer 2027)](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
