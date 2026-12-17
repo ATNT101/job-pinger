@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-17 05:35 | 2027 | MUFG | [MUFG Analyst Programme 2027 – Global Corporate Banking](https://hk.linkedin.com/jobs/view/mufg-analyst-programme-2027-%E2%80%93-global-corporate-banking-at-mufg-4503411674) | Hong Kong, Hong Kong SAR |
 | 2026-12-17 03:51 | 2027 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative (Summer 2027)](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
 | 2026-12-17 02:28 | IB-2028 | TD | [2028 Investment Banking Summer Analyst (Vancouver)](https://ca.linkedin.com/jobs/view/2028-investment-banking-summer-analyst-vancouver-at-td-4503297112) | Vancouver, British Columbia, Canada |
 | 2026-12-16 23:58 | 2027 | RBC (early talent) | [Summer 2027, Personal Banking- Client Advisor Student Intern, Greater Vancouver Region](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/VANCOUVER-British-Columbia-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern--Greater-Vancouver-Region_R-0000194721-1) | 4 Locations |
