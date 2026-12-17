@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-17 23:38 | IB-2028 | BMO | [BMO Capital Markets Summer 2028 Investment Banking Analyst, Montreal](https://ca.linkedin.com/jobs/view/bmo-capital-markets-summer-2028-investment-banking-analyst-montreal-at-bmo-4503787870) | Montreal, Quebec, Canada |
 | 2026-12-17 21:54 | IB-2028 | TD Securities | [2028 Investment Banking Summer Analyst (Vancouver)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Vancouver-British-Columbia/XMLNAME-2028-Investment-Banking-Summer-Analyst--Vancouver-_R_1528371) | Vancouver, British Columbia |
 | 2026-12-17 20:55 | 2027 | RBC (early talent) | [2027 Capital Markets, COO Group, Summer AI Engagement Analyst (12 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Capital-Markets--COO-Group--Summer-AI-Engagement-Analyst--12-months-_R-0000195559-1) | 90 WESTERN PKY:BEDFORD |
 | 2026-12-17 20:55 | 2027 | RBC (early talent) | [2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Business-Analyst--12-months-_R-0000195555-1) | TORONTO, Ontario, Canada |
