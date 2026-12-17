@@ -2,6 +2,9 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-17 20:55 | 2027 | RBC (early talent) | [2027 Capital Markets, COO Group, Summer AI Engagement Analyst (12 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Capital-Markets--COO-Group--Summer-AI-Engagement-Analyst--12-months-_R-0000195559-1) | 90 WESTERN PKY:BEDFORD |
+| 2026-12-17 20:55 | 2027 | RBC (early talent) | [2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Business-Analyst--12-months-_R-0000195555-1) | TORONTO, Ontario, Canada |
+| 2026-12-17 20:55 | 2027 | RBC (early talent) | [2027 Treasury Summer Intern, Term Funding and Securitization (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Treasury-Summer-Intern--Term-Funding-and-Securitization--4-Months-_R-0000195061) | TORONTO, Ontario, Canada |
 | 2026-12-17 17:42 | ? | William Blair | [London Investment Banking Summer Analyst, Secondary Advisory](https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-secondary-advisory-at-william-blair-4502023214) | London, England, United Kingdom |
 | 2026-12-17 17:42 | ? | William Blair | [London Investment Banking Summer Analyst, Fund Placement](https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-fund-placement-at-william-blair-4502026067) | London, England, United Kingdom |
 | 2026-12-17 13:13 | 2027 | Burford Capital | [2027 Summer Analyst](https://uk.linkedin.com/jobs/view/2027-summer-analyst-at-burford-capital-4503486426) | London, England, United Kingdom |
