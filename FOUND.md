@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-17 13:13 | 2027 | Burford Capital | [2027 Summer Analyst](https://uk.linkedin.com/jobs/view/2027-summer-analyst-at-burford-capital-4503486426) | London, England, United Kingdom |
 | 2026-12-17 12:21 | ? | Tricon Homes | [Real Estate Summer Analyst - Canadian Multi-Family](https://ca.linkedin.com/jobs/view/real-estate-summer-analyst-canadian-multi-family-at-tricon-homes-4503474755) | Toronto, Ontario, Canada |
 | 2026-12-17 11:09 | IB-2028 | Castleton Commodities International | [CCI UK Coffee Chats: Commodities Trading Summer Analyst Internship Programme (Summer 2028)](https://uk.linkedin.com/jobs/view/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-at-castleton-commodities-international-4501641414) | London, England, United Kingdom |
 | 2026-12-17 05:39 | 2027 | targetjobs UK | [Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://uk.linkedin.com/jobs/view/intern-antitrust-competition-economics-practice-summer-2027-at-targetjobs-uk-4502310898) | London Area, United Kingdom |
