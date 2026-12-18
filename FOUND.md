@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-18 18:55 | 2027 | TD Securities | [TDS - 2027 Summer Analyst Program](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/TDS---2027-Summer-Analyst-Program_R_1507034) | Toronto, Ontario |
 | 2026-12-18 18:02 | 2027 | Eurazeo | [INTERNSHIP - EURAZEO PLANETARY BOUNDARIES FUND (EPBF) - PRIVATE EQUITY - LONDON - S1 2027](https://uk.linkedin.com/jobs/view/internship-eurazeo-planetary-boundaries-fund-epbf-private-equity-london-s1-2027-at-eurazeo-4502529964) | London, England, United Kingdom |
 | 2026-12-18 17:57 | 2027 | La Caisse (Caisse de dépôt et placement du Québec) | [Stagiaire, Infrastructures - Valorisation (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-infrastructures-valorisation-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4501825004) | Montreal, Quebec, Canada |
 | 2026-12-18 17:36 | 2027 | RBC (global) | [2027 Capital Markets, COO Group, Summer Trade Execution Management Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Capital-Markets--COO-Group--Summer-Trade-Execution-Management-Intern--8-months-_R-0000195670) | 90 WESTERN PKY:BEDFORD |
