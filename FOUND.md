@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-18 04:12 | 2027 | Natixis Corporate & Investment Banking | [Intern, Global Markets Sales (From May to Aug 2027)](https://hk.linkedin.com/jobs/view/intern-global-markets-sales-from-may-to-aug-2027-at-natixis-corporate-investment-banking-4503931270) | Hong Kong, Hong Kong SAR |
 | 2026-12-18 02:11 | 2027 | Pharmascience | [Global Business Development & Portfolio Intern - Next Generation Leaders (Summer 2027)](https://ca.linkedin.com/jobs/view/global-business-development-portfolio-intern-next-generation-leaders-summer-2027-at-pharmascience-4502467920) | Montreal, Quebec, Canada |
 | 2026-12-17 23:38 | IB-2028 | BMO | [BMO Capital Markets Summer 2028 Investment Banking Analyst, Montreal](https://ca.linkedin.com/jobs/view/bmo-capital-markets-summer-2028-investment-banking-analyst-montreal-at-bmo-4503787870) | Montreal, Quebec, Canada |
 | 2026-12-17 21:54 | IB-2028 | TD Securities | [2028 Investment Banking Summer Analyst (Vancouver)](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Vancouver-British-Columbia/XMLNAME-2028-Investment-Banking-Summer-Analyst--Vancouver-_R_1528371) | Vancouver, British Columbia |
