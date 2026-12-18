@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-18 17:57 | 2027 | La Caisse (Caisse de dépôt et placement du Québec) | [Stagiaire, Infrastructures - Valorisation (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-infrastructures-valorisation-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4501825004) | Montreal, Quebec, Canada |
 | 2026-12-18 17:36 | 2027 | RBC (global) | [2027 Capital Markets, COO Group, Summer Trade Execution Management Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Capital-Markets--COO-Group--Summer-Trade-Execution-Management-Intern--8-months-_R-0000195670) | 90 WESTERN PKY:BEDFORD |
 | 2026-12-18 09:59 | 2027 | RBC (global) | [2027 Wealth Management, Summer Advisor Channel Sales Co-op (8 month)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Advisor-Channel-Sales-Co-op--8-month-_R-0000194743-1) | TORONTO, Ontario, Canada |
 | 2026-12-18 04:12 | 2027 | Natixis Corporate & Investment Banking | [Intern, Global Markets Sales (From May to Aug 2027)](https://hk.linkedin.com/jobs/view/intern-global-markets-sales-from-may-to-aug-2027-at-natixis-corporate-investment-banking-4503931270) | Hong Kong, Hong Kong SAR |
