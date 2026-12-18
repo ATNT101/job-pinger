@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-18 17:36 | 2027 | RBC (global) | [2027 Capital Markets, COO Group, Summer Trade Execution Management Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Capital-Markets--COO-Group--Summer-Trade-Execution-Management-Intern--8-months-_R-0000195670) | 90 WESTERN PKY:BEDFORD |
 | 2026-12-18 09:59 | 2027 | RBC (global) | [2027 Wealth Management, Summer Advisor Channel Sales Co-op (8 month)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Advisor-Channel-Sales-Co-op--8-month-_R-0000194743-1) | TORONTO, Ontario, Canada |
 | 2026-12-18 04:12 | 2027 | Natixis Corporate & Investment Banking | [Intern, Global Markets Sales (From May to Aug 2027)](https://hk.linkedin.com/jobs/view/intern-global-markets-sales-from-may-to-aug-2027-at-natixis-corporate-investment-banking-4503931270) | Hong Kong, Hong Kong SAR |
 | 2026-12-18 02:11 | 2027 | Pharmascience | [Global Business Development & Portfolio Intern - Next Generation Leaders (Summer 2027)](https://ca.linkedin.com/jobs/view/global-business-development-portfolio-intern-next-generation-leaders-summer-2027-at-pharmascience-4502467920) | Montreal, Quebec, Canada |
