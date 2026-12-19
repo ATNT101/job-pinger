@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-19 15:38 | 2027 | targetjobs UK | [2027 BNY Analyst Program – Investments (London)](https://uk.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-investments-london-at-targetjobs-uk-4503359906) | London Area, United Kingdom |
 | 2026-12-19 02:33 | 2027 | RBC (early talent) | [Summer 2027, Personal Banking- Client Advisor Student Intern](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/EDMONTON-Alberta-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern_R-0000195751-1) | EDMONTON, Alberta, Canada |
 | 2026-12-19 00:41 | 2027 | RBC (global) | [2027 Direct Investing, Summer Analyst (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Direct-Investing--Summer-Analyst--4-months-_R-0000195589) | TORONTO, Ontario, Canada |
 | 2026-12-19 00:26 | 2027 | Burford Capital | [Summer Analyst Intern (Summer 2027)](https://apply.workable.com/burford-capital/j/23CB1335AC/apply) | London, UK |
