@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-19 00:26 | 2027 | Burford Capital | [Summer Analyst Intern (Summer 2027)](https://apply.workable.com/burford-capital/j/23CB1335AC/apply) | London, UK |
 | 2026-12-18 22:30 | IB-2028 | CIBC | [Global Investment Banking, Summer 2028 Analyst - Vancouver](https://ca.linkedin.com/jobs/view/global-investment-banking-summer-2028-analyst-vancouver-at-cibc-4504183104) | Vancouver, British Columbia, Canada |
 | 2026-12-18 19:16 | IB-2028 | CIBC (campus) | [Global Investment Banking, Summer 2028 Analyst - Vancouver](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Vancouver-BC/Global-Investment-Banking--Summer-2028-Analyst---Vancouver_2626548) | Vancouver, BC |
 | 2026-12-18 18:55 | 2027 | TD Securities | [TDS - 2027 Summer Analyst Program](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/TDS---2027-Summer-Analyst-Program_R_1507034) | Toronto, Ontario |
