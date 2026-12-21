@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-21 22:40 | 2027 | RBC | [2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-coo-group-summer-business-analyst-12-months-at-rbc-4503769692) | Toronto, Ontario, Canada |
 | 2026-12-21 22:24 | 2027 | RBC | [2027 Summer, Financial Analyst, Insurance (8 Months)](https://ca.linkedin.com/jobs/view/2027-summer-financial-analyst-insurance-8-months-at-rbc-4502774047) | Mississauga, Ontario, Canada |
 | 2026-12-21 22:24 | 2027 | RBC | [2027 CFO, Summer Financial Analyst Opportunities (4-16 Months)](https://ca.linkedin.com/jobs/view/2027-cfo-summer-financial-analyst-opportunities-4-16-months-at-rbc-4504155989) | Mississauga, Ontario, Canada |
 | 2026-12-21 20:45 | 2027 | Royal Bank of Canada | [Credit Modeling & Methodology Intern (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) | Toronto, ON, Canada |
