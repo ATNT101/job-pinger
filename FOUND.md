@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-21 16:06 | IB-2028 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)- EN](https://ca.linkedin.com/jobs/view/2028-capital-markets-global-investment-banking-summer-analyst-4-months-en-at-rbc-4504813663) | Montreal, Quebec, Canada |
 | 2026-12-21 14:16 | 2027 | Scotiabank | [2027 Investment Banking Summer Analyst, Energy](https://jobs.scotiabank.com/job/Houston-2027-Investment-Banking-Summer-Analyst%2C-Energy-TX-78234/609157917/) |  |
 | 2026-12-21 14:16 | 2027 | Scotiabank | [2027 Investment Banking Summer Analyst, Power & Utilities](https://jobs.scotiabank.com/job/Houston-2027-Investment-Banking-Summer-Analyst%2C-Power-&-Utilities-TX-78234/609158117/) |  |
 | 2026-12-19 15:38 | 2027 | targetjobs UK | [2027 BNY Analyst Program – Investments (London)](https://uk.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-investments-london-at-targetjobs-uk-4503359906) | London Area, United Kingdom |
