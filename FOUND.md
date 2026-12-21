@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-21 20:13 | 2027 | Royal Bank of Canada | [Credit Modeling Intern - Credit Modeling & Methodology (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Toronto, ON, Canada |
 | 2026-12-21 17:47 | ? | William Blair | [London Investment Banking Summer Analyst, Debt Advisory](https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-debt-advisory-at-william-blair-4503115310) | London, England, United Kingdom |
 | 2026-12-21 17:05 | 2027 | TD Securities | [2027 Summer Internship - Investment Banking (Global Energy, Power and Utilities Team)](https://uk.linkedin.com/jobs/view/2027-summer-internship-investment-banking-global-energy-power-and-utilities-team-at-td-securities-4504827704) | London, England, United Kingdom |
 | 2026-12-21 16:33 | 2027 | Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada |
