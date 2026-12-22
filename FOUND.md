@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-22 01:02 | 2027 | La Caisse (Caisse de dépôt et placement du Québec) | [Stagiaire, Placements privés - Infrastructures (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-placements-priv%C3%A9s-infrastructures-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4504083761) | Montreal, Quebec, Canada |
 | 2026-12-21 23:59 | 2027 | RBC | [2027 Treasury Summer Intern, Term Funding and Securitization (4 Months)](https://ca.linkedin.com/jobs/view/2027-treasury-summer-intern-term-funding-and-securitization-4-months-at-rbc-4503778397) | Toronto, Ontario, Canada |
 | 2026-12-21 23:17 | 2027 | Ontario Power Generation | [Summer 2027 - Co-Op - Fund Management - Toronto](https://ca.linkedin.com/jobs/view/summer-2027-co-op-fund-management-toronto-at-ontario-power-generation-4503132409) | Toronto, Ontario, Canada |
 | 2026-12-21 22:40 | 2027 | RBC | [2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-coo-group-summer-business-analyst-12-months-at-rbc-4503769692) | Toronto, Ontario, Canada |
