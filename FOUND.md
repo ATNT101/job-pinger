@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-22 14:58 | 2027 | RBC (early talent) | [2027 CAE Group, Summer Finance Internal Audit Student (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE-Group--Summer-Finance-Internal-Audit-Student--4-months-_R-0000195723) | TORONTO, Ontario, Canada |
 | 2026-12-22 04:53 | 2027 | RBC (early talent) | [2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560-1) | TORONTO, Ontario, Canada |
 | 2026-12-22 04:53 | 2027 | RBC (early talent) | [2027 Capital Markets, Summer Financial Risk Internal Audit Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Summer-Financial-Risk-Internal-Audit-Intern--4-Months-_R-0000195668) | TORONTO, Ontario, Canada |
 | 2026-12-22 04:53 | 2027 | RBC (early talent) | [2027 CAE, Summer Internal Auditor (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Internal-Auditor--4-months-_R-0000195702) | TORONTO, Ontario, Canada |
