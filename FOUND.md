@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-23 15:54 | 2027 | EY | [Intern - Tax, International Tax and Transaction Services (Summer 2027)](https://sg.linkedin.com/jobs/view/intern-tax-international-tax-and-transaction-services-summer-2027-at-ey-4503628671) | Singapore, Singapore |
 | 2026-12-23 10:49 | 2027 | BDO UK | [2027 Mergers & Acquisitions Industrial Placement Programme](https://uk.linkedin.com/jobs/view/2027-mergers-acquisitions-industrial-placement-programme-at-bdo-uk-4505917852) | England, United Kingdom |
 | 2026-12-23 00:56 | 2027 | La Caisse (Caisse de dépôt et placement du Québec) | [Stagiaire, Optimisation des évaluations d'investissements privés (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-optimisation-des-%C3%A9valuations-d-investissements-priv%C3%A9s-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4504624333) | Montreal, Quebec, Canada |
 | 2026-12-23 00:35 | 2027 | RBC (global) | [Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925) | TORONTO, Ontario, Canada |
