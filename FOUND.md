@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-23 00:56 | 2027 | La Caisse (Caisse de dépôt et placement du Québec) | [Stagiaire, Optimisation des évaluations d'investissements privés (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-optimisation-des-%C3%A9valuations-d-investissements-priv%C3%A9s-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4504624333) | Montreal, Quebec, Canada |
 | 2026-12-23 00:35 | 2027 | RBC (global) | [Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925) | TORONTO, Ontario, Canada |
 | 2026-12-22 20:24 | 2027 | Royal Bank of Canada | [Financial Crimes Reporting Intern (Summer 2027)](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | Toronto, ON, Canada |
 | 2026-12-22 16:17 | 2027 | RBC (early talent) | [2027 CAE, Summer Model Risk Analyst (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Model-Risk-Analyst--4-months-_R-0000195800) | TORONTO, Ontario, Canada |
