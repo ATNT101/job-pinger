@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-24 18:04 | 2027 | OCBC | [Internship: Global Transactional Banking Division, Global Transaction Banking Divisional Office, Client Solutions, Planning & Controls Services [Jan to Jun 2027]](https://sg.linkedin.com/jobs/view/internship-global-transactional-banking-division-global-transaction-banking-divisional-office-client-solutions-planning-controls-services-jan-to-jun-2027-at-ocbc-4498132912) | Singapore, Singapore |
 | 2026-12-24 17:53 | 2027 | Deloitte | [Analyst Intern, Resource Evaluation & Advisory - Summer 2027 - Calgary](https://ca.linkedin.com/jobs/view/analyst-intern-resource-evaluation-advisory-summer-2027-calgary-at-deloitte-4504899507) | Calgary, Alberta, Canada |
 | 2026-12-24 11:14 | 2027 | IHG Hotels & Resorts | [Intern, Investment Analysis - Singapore - Starting in February 2027](https://sg.linkedin.com/jobs/view/intern-investment-analysis-singapore-starting-in-february-2027-at-ihg-hotels-resorts-4488279604) | Singapore, Singapore |
 | 2026-12-24 09:50 | IB-2028 | targetjobs UK | [CCI UK Coffee Chats: Commodities Trading Summer Analyst Internship Programme (Summer 2028)](https://uk.linkedin.com/jobs/view/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-at-targetjobs-uk-4504953619) | London Area, United Kingdom |
