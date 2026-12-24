@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-24 09:50 | IB-2028 | targetjobs UK | [CCI UK Coffee Chats: Commodities Trading Summer Analyst Internship Programme (Summer 2028)](https://uk.linkedin.com/jobs/view/cci-uk-coffee-chats-commodities-trading-summer-analyst-internship-programme-summer-2028-at-targetjobs-uk-4504953619) | London Area, United Kingdom |
 | 2026-12-24 00:12 | 2027 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern (Summer 2027)](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada |
 | 2026-12-23 16:10 | 2027 | RBC (early talent) | [2027 Summer, Personal Banking - Client Advisor Student Intern](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TERRACE-British-Columbia-Canada/XMLNAME-2027-Summer--Personal-Banking---Client-Advisor-Student-Intern_R-0000194553) | TERRACE, British Columbia, Canada |
 | 2026-12-23 16:10 | 2027 | Keppel Ltd. | [[Keppel Internship Programme 2027] Intern, Finance (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-finance-june-dec-2027-at-keppel-ltd-4494290451) | Singapore, Singapore |
