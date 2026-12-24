@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-24 00:12 | 2027 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern (Summer 2027)](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada |
 | 2026-12-23 16:10 | 2027 | RBC (early talent) | [2027 Summer, Personal Banking - Client Advisor Student Intern](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TERRACE-British-Columbia-Canada/XMLNAME-2027-Summer--Personal-Banking---Client-Advisor-Student-Intern_R-0000194553) | TERRACE, British Columbia, Canada |
 | 2026-12-23 16:10 | 2027 | Keppel Ltd. | [[Keppel Internship Programme 2027] Intern, Finance (June - Dec 2027)](https://sg.linkedin.com/jobs/view/keppel-internship-programme-2027-intern-finance-june-dec-2027-at-keppel-ltd-4494290451) | Singapore, Singapore |
 | 2026-12-23 15:54 | 2027 | EY | [Intern - Tax, International Tax and Transaction Services (Summer 2027)](https://sg.linkedin.com/jobs/view/intern-tax-international-tax-and-transaction-services-summer-2027-at-ey-4503628671) | Singapore, Singapore |
