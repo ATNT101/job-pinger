@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-25 00:44 | 2027 | BMO | [Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://ca.linkedin.com/jobs/view/wealth-digital-first-analyst-summer-2027-co-op-internship-4-months-at-bmo-4506199309) | Toronto, Ontario, Canada |
 | 2026-12-24 23:25 | 2027 | Deloitte | [Analyst Intern, Technical Mining Advisory - Summer 2027 - Calgary](https://ca.linkedin.com/jobs/view/analyst-intern-technical-mining-advisory-summer-2027-calgary-at-deloitte-4504897421) | Calgary, Alberta, Canada |
 | 2026-12-24 22:27 | 2027 | targetjobs UK | [2027 BNY Analyst Program – Credit & Lending (London)](https://uk.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888) | London Area, United Kingdom |
 | 2026-12-24 22:22 | 2027 | RBC | [2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)](https://ca.linkedin.com/jobs/view/2027-summer-grm-high-risk-client-management-analyst-intern-4-months-at-rbc-4504886545) | Toronto, Ontario, Canada |
