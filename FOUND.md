@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-25 20:11 | 2027 | Los Angeles Capital | [Global Trading Intern (Summer 2027)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | LA |
 | 2026-12-25 16:40 | 2027 | Legal & General | [Intern - Finance - London - 2027](https://uk.linkedin.com/jobs/view/intern-finance-london-2027-at-legal-general-4505191946) | London, England, United Kingdom |
 | 2026-12-25 16:09 | 2027 | targetjobs UK | [2027 Trading and Research Summer Internship](https://hk.linkedin.com/jobs/view/2027-trading-and-research-summer-internship-at-targetjobs-uk-4505259207) | Hong Kong SAR |
 | 2026-12-25 15:53 | ? | targetjobs UK | [London Investment Banking Summer Analyst, Fund Placement](https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-fund-placement-at-targetjobs-uk-4505245666) | London Area, United Kingdom |
