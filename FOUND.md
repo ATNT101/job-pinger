@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-25 15:37 | 2027 | targetjobs UK | [2027 Private Equity Internship](https://uk.linkedin.com/jobs/view/2027-private-equity-internship-at-targetjobs-uk-4505243740) | London Area, United Kingdom |
 | 2026-12-25 15:00 | 2027 | targetjobs UK | [Finance & Accounting Summer Internship 2027](https://uk.linkedin.com/jobs/view/finance-accounting-summer-internship-2027-at-targetjobs-uk-4505240027) | West Thurrock, England, United Kingdom |
 | 2026-12-25 12:39 | 2027 | RBC (early talent) | [2027 CAE, Summer Global Credit Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Global-Credit-Intern--4-months-_R-0000195912) | TORONTO, Ontario, Canada |
 | 2026-12-25 00:44 | 2027 | BMO | [Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://ca.linkedin.com/jobs/view/wealth-digital-first-analyst-summer-2027-co-op-internship-4-months-at-bmo-4506199309) | Toronto, Ontario, Canada |
