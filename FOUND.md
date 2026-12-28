@@ -2,6 +2,10 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant - Oakville, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Oakville-ON-CAN/Private-Wealth-Administrative-Assistant---Oakville--Summer-2027--Co-op-Internship----4-months_R260032711-2) | Oakville, ON, CAN |
+| 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant - Winnipeg MB, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Winnipeg-MB-CAN/Private-Wealth-Administrative-Assistant---Winnipeg-MB--Summer-2027--Co-op-Internship----4-months_R260034422-1) | Winnipeg, MB, CAN |
+| 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-ON-CAN/Private-Wealth-Administrative-Assistant--Summer-2027--Co-op-Internship----4-months_R260032820-2) | Toronto, ON, CAN |
+| 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant - Halifax, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Halifax-NS-CAN/Private-Wealth-Administrative-Assistant---Halifax--Summer-2027--Co-op-Internship----4-months_R260032709-2) | Halifax, NS, CAN |
 | 2026-12-28 05:12 | IB-2028 | J.P. Morgan | [2028 Global Investment Banking Summer Analyst Program – Calgary](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813637) | Calgary, AB, Canada |
 | 2026-12-28 00:56 | 2027 | Legal & General | [Intern - Finance - Cardiff - 2027](https://uk.linkedin.com/jobs/view/intern-finance-cardiff-2027-at-legal-general-4505191938) | Cardiff, Wales, United Kingdom |
 | 2026-12-26 12:57 | 2027 | RBC | [2027 Summer - GRM, Quantitative Risk Intern (4 Months)](https://ca.linkedin.com/jobs/view/2027-summer-grm-quantitative-risk-intern-4-months-at-rbc-4505100210) | Toronto, Ontario, Canada |
