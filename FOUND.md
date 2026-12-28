@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-28 00:56 | 2027 | Legal & General | [Intern - Finance - Cardiff - 2027](https://uk.linkedin.com/jobs/view/intern-finance-cardiff-2027-at-legal-general-4505191938) | Cardiff, Wales, United Kingdom |
 | 2026-12-26 12:57 | 2027 | RBC | [2027 Summer - GRM, Quantitative Risk Intern (4 Months)](https://ca.linkedin.com/jobs/view/2027-summer-grm-quantitative-risk-intern-4-months-at-rbc-4505100210) | Toronto, Ontario, Canada |
 | 2026-12-26 12:57 | 2027 | RBC | [Summer 2027, Personal Banking- Client Advisor Student Intern](https://ca.linkedin.com/jobs/view/summer-2027-personal-banking-client-advisor-student-intern-at-rbc-4506303910) | Brampton, Ontario, Canada |
 | 2026-12-25 20:11 | 2027 | Los Angeles Capital | [Global Trading Intern (Summer 2027)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | LA |
