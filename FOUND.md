@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-28 17:06 | IB-2028 | JPMorganChase | [2028 Global Investment Banking Summer Analyst Program - Calgary](https://ca.linkedin.com/jobs/view/2028-global-investment-banking-summer-analyst-program-calgary-at-jpmorganchase-4506828335) | Calgary, Alberta, Canada |
 | 2026-12-28 13:30 | 2027 | Rothschild & Co | [stage analyste en private equity fonds de co investissement single asset juillet 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/stage--analyste-en-private-equity--fonds-de-co-investissement--single-asset--juillet-2027/) |  |
 | 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant - Oakville, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Oakville-ON-CAN/Private-Wealth-Administrative-Assistant---Oakville--Summer-2027--Co-op-Internship----4-months_R260032711-2) | Oakville, ON, CAN |
 | 2026-12-28 05:54 | 2027 | BMO | [Private Wealth Administrative Assistant - Winnipeg MB, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Winnipeg-MB-CAN/Private-Wealth-Administrative-Assistant---Winnipeg-MB--Summer-2027--Co-op-Internship----4-months_R260034422-1) | Winnipeg, MB, CAN |
