@@ -2720,9 +2720,17 @@
   "d": "2026-12-28",
   "t": "bmoprivatewealthadministrativeassistanthalifaxsummer2027coopinternship4months"
  },
+ "wd:bmo:R260032710": {
+  "d": "2026-12-28",
+  "t": "bmoprivatewealthadministrativeassistantcalgarysummer2027coopinternship4months"
+ },
  "wd:bmo:R260032711": {
   "d": "2026-12-28",
   "t": "bmoprivatewealthadministrativeassistantoakvillesummer2027coopinternship4months"
+ },
+ "wd:bmo:R260032712": {
+  "d": "2026-12-28",
+  "t": "bmoprivatewealthadministrativeassistantvancouversummer2027coopinternship4months"
  },
  "wd:bmo:R260032820": {
   "d": "2026-12-28",
@@ -2731,6 +2739,14 @@
  "wd:bmo:R260033067": {
   "d": "2026-12-01",
   "t": "bmobmocapitalmarketssummer2028investmentbankinganalystinterncalgary"
+ },
+ "wd:bmo:R260034408": {
+  "d": "2026-12-28",
+  "t": "bmoprivatewealthadministrativeassistantkelownabcsummer2027coopinternship4months"
+ },
+ "wd:bmo:R260034409": {
+  "d": "2026-12-28",
+  "t": "bmoprivatewealthadministrativeassistantkamloopsbcsummer2027coopinternship4months"
  },
  "wd:bmo:R260034411": {
   "d": "2026-12-28",
@@ -2743,6 +2759,10 @@
  "wd:bmo:R260034559": {
   "d": "2026-12-18",
   "t": "bmobmocapitalmarketssummer2028investmentbankinganalystmontreal"
+ },
+ "wd:bmo:R260034781": {
+  "d": "2026-12-28",
+  "t": "bmoprivatewealthadministrativeassistantedmontonabsummer2027coopinternship4months"
  },
  "wd:cibc:2618315": {
   "d": "2026-10-20",
