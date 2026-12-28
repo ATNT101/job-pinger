@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-28 22:54 | 2027 | RBC | [2027 Capital Markets, Summer Financial Risk Internal Audit Intern (4 Months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-summer-financial-risk-internal-audit-intern-4-months-at-rbc-4505145201) | Toronto, Ontario, Canada |
 | 2026-12-28 18:04 | 2027 | BMO | [Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409-1) | Kamloops, BC, CAN |
 | 2026-12-28 18:04 | 2027 | BMO | [Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408-1) | Kelowna, BC, CAN |
 | 2026-12-28 18:04 | 2027 | BMO | [Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712) | Vancouver, BC, CAN |
