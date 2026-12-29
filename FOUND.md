@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-29 10:54 | 2027 | OMERS | [Student, Accounting (Summer 2027, 4 or 8 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Accounting--Summer-2027--4-or-8-Months-_JR-8643) | Head Office Toronto |
+| 2026-12-29 10:54 | 2027 | OMERS | [Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Investment-Operations---Capital-Markets-Finance--Summer-2027--4-Months-_JR-8641) | Head Office Toronto |
 | 2026-12-29 02:24 | 2027 | OMERS | [Student, Corporate Finance (Summer 2027, 8 Months)](https://ca.linkedin.com/jobs/view/student-corporate-finance-summer-2027-8-months-at-omers-4505033946) | Toronto, Ontario, Canada |
 | 2026-12-29 01:00 | 2027 | OMERS | [Student, Portfolio Construction (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-portfolio-construction-summer-2027-4-months-at-omers-4505052114) | Toronto, Ontario, Canada |
 | 2026-12-29 00:34 | 2027 | OMERS | [Student Analyst, Total Portfolio Management (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-analyst-total-portfolio-management-summer-2027-4-months-at-omers-4505038764) | Toronto, Ontario, Canada |
