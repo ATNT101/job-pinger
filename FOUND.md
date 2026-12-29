@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-29 00:34 | 2027 | OMERS | [Student Analyst, Total Portfolio Management (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-analyst-total-portfolio-management-summer-2027-4-months-at-omers-4505038764) | Toronto, Ontario, Canada |
 | 2026-12-29 00:13 | 2027 | OMERS | [Student Analyst, Global Credit, Structured Capital & Insurance (Summer 2027, 4 or 8 Months)](https://ca.linkedin.com/jobs/view/student-analyst-global-credit-structured-capital-insurance-summer-2027-4-or-8-months-at-omers-4505038766) | Toronto, Ontario, Canada |
 | 2026-12-29 00:13 | 2027 | OMERS | [Student Analyst, Valuations (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-analyst-valuations-summer-2027-4-months-at-omers-4505043627) | Toronto, Ontario, Canada |
 | 2026-12-28 22:54 | 2027 | RBC | [2027 Capital Markets, Summer Financial Risk Internal Audit Intern (4 Months)](https://ca.linkedin.com/jobs/view/2027-capital-markets-summer-financial-risk-internal-audit-intern-4-months-at-rbc-4505145201) | Toronto, Ontario, Canada |
