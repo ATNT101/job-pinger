@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-29 02:24 | 2027 | OMERS | [Student, Corporate Finance (Summer 2027, 8 Months)](https://ca.linkedin.com/jobs/view/student-corporate-finance-summer-2027-8-months-at-omers-4505033946) | Toronto, Ontario, Canada |
 | 2026-12-29 01:00 | 2027 | OMERS | [Student, Portfolio Construction (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-portfolio-construction-summer-2027-4-months-at-omers-4505052114) | Toronto, Ontario, Canada |
 | 2026-12-29 00:34 | 2027 | OMERS | [Student Analyst, Total Portfolio Management (Summer 2027, 4 Months)](https://ca.linkedin.com/jobs/view/student-analyst-total-portfolio-management-summer-2027-4-months-at-omers-4505038764) | Toronto, Ontario, Canada |
 | 2026-12-29 00:13 | 2027 | OMERS | [Student Analyst, Global Credit, Structured Capital & Insurance (Summer 2027, 4 or 8 Months)](https://ca.linkedin.com/jobs/view/student-analyst-global-credit-structured-capital-insurance-summer-2027-4-or-8-months-at-omers-4505038766) | Toronto, Ontario, Canada |
