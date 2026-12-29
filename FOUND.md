@@ -2,6 +2,8 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-29 18:36 | 2027 | BMO | [Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months](https://ca.linkedin.com/jobs/view/analyst-capital-markets-treasury-summer-2027-co-op-internship-4-months-at-bmo-4507066686) | Toronto, Ontario, Canada |
+| 2026-12-29 18:36 | 2027 | BMO | [Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://ca.linkedin.com/jobs/view/finance-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507058941) | Toronto, Ontario, Canada |
 | 2026-12-29 16:56 | 2027 | Deloitte | [2027 Audit & Assurance Summer Internship Programme - NI](https://uk.linkedin.com/jobs/view/2027-audit-assurance-summer-internship-programme-ni-at-deloitte-4498215755) | Belfast, Northern Ireland, United Kingdom |
 | 2026-12-29 10:54 | 2027 | OMERS | [Student, Accounting (Summer 2027, 4 or 8 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Accounting--Summer-2027--4-or-8-Months-_JR-8643) | Head Office Toronto |
 | 2026-12-29 10:54 | 2027 | OMERS | [Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Investment-Operations---Capital-Markets-Finance--Summer-2027--4-Months-_JR-8641) | Head Office Toronto |
