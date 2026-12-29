@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-29 16:56 | 2027 | Deloitte | [2027 Audit & Assurance Summer Internship Programme - NI](https://uk.linkedin.com/jobs/view/2027-audit-assurance-summer-internship-programme-ni-at-deloitte-4498215755) | Belfast, Northern Ireland, United Kingdom |
 | 2026-12-29 10:54 | 2027 | OMERS | [Student, Accounting (Summer 2027, 4 or 8 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Accounting--Summer-2027--4-or-8-Months-_JR-8643) | Head Office Toronto |
 | 2026-12-29 10:54 | 2027 | OMERS | [Student, Investment Operations - Capital Markets Finance (Summer 2027, 4 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Head-Office-Toronto/Student--Investment-Operations---Capital-Markets-Finance--Summer-2027--4-Months-_JR-8641) | Head Office Toronto |
 | 2026-12-29 02:24 | 2027 | OMERS | [Student, Corporate Finance (Summer 2027, 8 Months)](https://ca.linkedin.com/jobs/view/student-corporate-finance-summer-2027-8-months-at-omers-4505033946) | Toronto, Ontario, Canada |
