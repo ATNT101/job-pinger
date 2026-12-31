@@ -2,6 +2,7 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2026-12-31 19:45 | 2027 | OMERS | [Student, Investment Accounting (Summer 2027, 8 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Toronto-Ontario/Student--Investment-Accounting--Summer-2027--8-Months-_JR-8657) | Toronto, Ontario |
 | 2026-12-30 06:14 | 2027 | targetjobs UK | [2027 Corporate Treasury Industrial Placement Programme](https://uk.linkedin.com/jobs/view/2027-corporate-treasury-industrial-placement-programme-at-targetjobs-uk-4505221763) | London Area, United Kingdom |
 | 2026-12-29 19:07 | 2027 | OMERS | [Student Analyst, Investment Accounting (Summer 2027, 8 Months)](https://ca.linkedin.com/jobs/view/student-analyst-investment-accounting-summer-2027-8-months-at-omers-4505315303) | Toronto, Ontario, Canada |
 | 2026-12-29 18:36 | 2027 | BMO | [Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months](https://ca.linkedin.com/jobs/view/analyst-capital-markets-treasury-summer-2027-co-op-internship-4-months-at-bmo-4507066686) | Toronto, Ontario, Canada |
