@@ -2,6 +2,9 @@
 
 | When (UTC) | Track | Firm | Role | Location |
 |---|---|---|---|---|
+| 2027-01-01 05:23 | IB-2028 | Wells Fargo | [2028 Markets Summer Analyst Program - Early Careers](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833) | 3 Locations |
+| 2027-01-01 05:23 | IB-2028 | Wells Fargo | [2028 Commercial Real Estate Summer Analyst Program - Early Careers](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program---Early-Careers_R-592847) | 4 Locations |
+| 2027-01-01 05:23 | 2028 | Wells Fargo | [2028 Corporate Banking Summer Internship – Early Careers](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers_R-592632-1) | 2 Locations |
 | 2027-01-01 04:57 | 2027 | emotion Capital | [ETA｜Search Fund Internship - 2027](https://hk.linkedin.com/jobs/view/eta%EF%BD%9Csearch-fund-internship-2027-at-emotion-capital-4506766450) | Hong Kong SAR |
 | 2026-12-31 19:45 | 2027 | OMERS | [Student, Investment Accounting (Summer 2027, 8 Months)](https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/Toronto-Ontario/Student--Investment-Accounting--Summer-2027--8-Months-_JR-8657) | Toronto, Ontario |
 | 2026-12-30 06:14 | 2027 | targetjobs UK | [2027 Corporate Treasury Industrial Placement Programme](https://uk.linkedin.com/jobs/view/2027-corporate-treasury-industrial-placement-programme-at-targetjobs-uk-4505221763) | London Area, United Kingdom |
